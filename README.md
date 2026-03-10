@@ -148,7 +148,7 @@ Durante o desenvolvimento deste projeto foram aplicados conhecimentos importante
 
 ---
 
-# 👩‍💻 Autor
+# 👩‍💻 Autora
 Feito por [Kiara (Suellen B.)]
 
 Projeto desenvolvido como parte do desafio de **Data Science da Alura**.
